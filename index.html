@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mahesh Baviskar | DevOps Engineer Portfolio</title>
-  
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  
+
   <!-- Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
@@ -29,7 +29,7 @@
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    
+
     html { scroll-behavior: smooth; }
 
     body {
@@ -65,8 +65,8 @@
     }
     .logo { font-weight: 800; font-size: 1.5rem; color: var(--primary); text-decoration: none; }
     .nav-links { display: flex; gap: 2rem; list-style: none; }
-    .nav-links a { 
-      text-decoration: none; color: var(--text-muted); 
+    .nav-links a {
+      text-decoration: none; color: var(--text-muted);
       font-size: 0.9rem; font-weight: 500; transition: color 0.2s;
     }
     .nav-links a:hover { color: var(--primary); }
@@ -88,10 +88,10 @@
     .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; line-height: 1.1; margin-bottom: 1.5rem; }
     .hero h1 span { color: var(--primary); }
     .hero p { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2.5rem; max-width: 600px; }
-    
+
     .btn-group { display: flex; gap: 1rem; flex-wrap: wrap; }
     .btn {
-      padding: 0.8rem 1.8rem; border-radius: 8px; font-weight: 600; 
+      padding: 0.8rem 1.8rem; border-radius: 8px; font-weight: 600;
       text-decoration: none; transition: all 0.3s; cursor: pointer;
       display: inline-flex; align-items: center; gap: 0.5rem;
     }
@@ -120,16 +120,16 @@
     .section-header h2 { font-size: 2.5rem; margin-bottom: 1rem; }
     .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
     .skill-card {
-      background: var(--surface); border: 1px solid var(--border); 
+      background: var(--surface); border: 1px solid var(--border);
       padding: 2rem; border-radius: 16px; transition: all 0.3s;
     }
     .skill-card:hover { border-color: var(--primary); transform: translateY(-5px); }
     .skill-icon { color: var(--primary); margin-bottom: 1rem; }
     .skill-card h3 { margin-bottom: 1rem; font-size: 1.2rem; }
     .tag-cloud { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .tag { 
-      background: rgba(59, 130, 246, 0.1); color: var(--primary); 
-      padding: 4px 10px; border-radius: 4px; font-size: 0.75rem; 
+    .tag {
+      background: rgba(59, 130, 246, 0.1); color: var(--primary);
+      padding: 4px 10px; border-radius: 4px; font-size: 0.75rem;
       font-family: var(--font-mono);
     }
 
@@ -145,8 +145,8 @@
     .project-info h3 { margin-bottom: 0.5rem; }
     .project-info p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
     .project-links { display: flex; gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
-    .project-links a { 
-      text-decoration: none; color: var(--primary); font-size: 0.85rem; 
+    .project-links a {
+      text-decoration: none; color: var(--primary); font-size: 0.85rem;
       font-weight: 600; display: flex; align-items: center; gap: 4px;
     }
 
@@ -155,13 +155,14 @@
       background: var(--surface); border: 1px solid var(--border);
       padding: 3rem; border-radius: 24px; text-align: center;
     }
-    .social-links { display: flex; justify-content: center; gap: 1.5rem; margin-top: 2rem; }
+    .social-links { display: flex; justify-content: center; gap: 1.25rem; margin-top: 2rem; flex-wrap: wrap; }
     .social-btn {
       width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;
       background: var(--bg); border: 1px solid var(--border); border-radius: 12px;
       color: var(--text-main); transition: 0.3s; text-decoration: none;
     }
     .social-btn:hover { border-color: var(--primary); color: var(--primary); transform: scale(1.1); }
+    .social-btn svg { width: 22px; height: 22px; display: block; }
 
     /* Footer */
     footer { padding: 40px 0; border-top: 1px solid var(--border); color: var(--text-dim); text-align: center; font-size: 0.85rem; }
@@ -184,12 +185,11 @@
     <div class="container nav-content">
       <a href="#" class="logo">MB.</a>
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <a href="mailto:maheshbaviskar@gmail.com" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">Hire Me</a>
+      <a href="mailto:mpbaviskar05@gmail.com" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">Hire Me</a>
     </div>
   </nav>
 
@@ -206,7 +206,6 @@
           <p>DevOps Engineer with 4+ years of experience at HCL Technologies. Specializing in AWS, Kubernetes, and Terraform to build resilient, automated systems.</p>
           <div class="btn-group">
             <a href="#projects" class="btn btn-primary">View My Work <i data-lucide="arrow-right" size="18"></i></a>
-            <!-- PUT YOUR LINKEDIN LINK HERE -->
             <a href="https://linkedin.com/in/mahesh-baviskar" target="_blank" class="btn btn-secondary">LinkedIn <i data-lucide="external-link" size="18"></i></a>
           </div>
         </div>
@@ -220,11 +219,11 @@
             <div class="terminal-body">
               <p><span class="code-comment">// DevOps Profile</span></p>
               <p><span class="code-key">const</span> engineer = {</p>
-              <p>&nbsp;&nbsp;name: <span class="code-val">"Mahesh Baviskar"</span>,</p>
-              <p>&nbsp;&nbsp;role: <span class="code-val">"DevOps Engineer"</span>,</p>
-              <p>&nbsp;&nbsp;exp: <span class="code-val">"4+ Years"</span>,</p>
-              <p>&nbsp;&nbsp;location: <span class="code-val">"Noida, India"</span>,</p>
-              <p>&nbsp;&nbsp;focus: [<span class="code-val">"EKS"</span>, <span class="code-val">"IaC"</span>, <span class="code-val">"CI/CD"</span>]</p>
+              <p>  name: <span class="code-val">"Mahesh Baviskar"</span>,</p>
+              <p>  role: <span class="code-val">"DevOps Engineer"</span>,</p>
+              <p>  exp: <span class="code-val">"4+ Years"</span>,</p>
+              <p>  location: <span class="code-val">"Noida, India"</span>,</p>
+              <p>  focus: [<span class="code-val">"EKS"</span>, <span class="code-val">"IaC"</span>, <span class="code-val">"CI/CD"</span>]</p>
               <p>};</p>
               <br>
               <p><span class="code-key">admin@mahesh</span>:~$ terraform apply</p>
@@ -291,7 +290,7 @@
           <div class="project-card">
             <div class="project-info">
               <h3>3-TierAppChallenger</h3>
-              <p>Deploying the 3 tier app using the kuberntes.</p>
+              <p>Deploying the 3 tier app using the kubernetes.</p>
               <div class="tag-cloud">
                 <span class="tag">Terraform</span>
                 <span class="tag">EKS</span>
@@ -299,8 +298,7 @@
               </div>
             </div>
             <div class="project-links">
-              <!-- REPLACE WITH YOUR ACTUAL PROJECT GITHUB LINK -->
-              <a href="https://github.com/Mahesh9093/Mahesh9093" target="_blank"><i data-lucide="github" size="16"></i> View Code</a>
+              <a href="https://github.com/Mahesh9093/Mahesh9093" target="_blank">View Code</a>
               <a href="#" target="_blank"><i data-lucide="external-link" size="16"></i> Documentation</a>
             </div>
           </div>
@@ -308,17 +306,16 @@
           <!-- Project 2 -->
           <div class="project-card">
             <div class="project-info">
-              <h3>AWS native ci/cd </h3>
+              <h3>AWS native ci/cd</h3>
               <p>https://github.com/Mahesh9093/Project-brain-task.</p>
               <div class="tag-cloud">
-                <span class="tag">AWS </span>
+                <span class="tag">AWS</span>
                 <span class="tag">Kubernetes</span>
                 <span class="tag">Docker</span>
               </div>
             </div>
             <div class="project-links">
-              <!-- REPLACE WITH YOUR ACTUAL PROJECT GITHUB LINK -->
-              <a href="https://github.com/Mahesh9093/Project-brain-task" target="_blank"><i data-lucide="github" size="16"></i> View Code</a>
+              <a href="https://github.com/Mahesh9093/Project-brain-task" target="_blank">View Code</a>
             </div>
           </div>
         </div>
@@ -331,17 +328,26 @@
         <div class="contact-container">
           <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Let's Build Something Great</h2>
           <p style="color:var(--text-muted); margin-bottom: 2rem;">I'm currently looking for new opportunities in DevOps and Cloud Engineering.</p>
-          
+
           <a href="mailto:mpbaviskar05@gmail.com" class="btn btn-primary" style="gap: 0.5rem;"><i data-lucide="mail"></i> Send me an Email</a>
 
           <div class="social-links">
-            <a href="https://github.com/Mahesh9093" target="_blank" class="social-btn" title="GitHub">
-              <i data-lucide="github"></i>
+            <!-- GitHub Logo SVG -->
+            <a href="https://github.com/Mahesh9093" target="_blank" rel="noopener noreferrer" class="social-btn" title="GitHub" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
             </a>
-            <a href="https://linkedin.com/in/mahesh-baviskar" target="_blank" class="social-btn" title="LinkedIn">
-              <i data-lucide="linkedin"></i>
+
+            <!-- LinkedIn Logo SVG -->
+            <a href="https://linkedin.com/in/mahesh-baviskar" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19ZM8.34 10.67H5.67V18.33H8.34V10.67ZM7 6.5A1.58 1.58 0 1 0 7 9.66A1.58 1.58 0 0 0 7 6.5ZM18.33 13.78C18.33 11.42 16.91 10.42 15.17 10.42C13.76 10.42 13.03 11.2 12.67 11.77V10.67H10.11C10.14 11.34 10.11 18.33 10.11 18.33H12.78V14.05C12.78 13.82 12.8 13.59 12.87 13.43C13.05 12.98 13.47 12.51 14.18 12.51C15.1 12.51 15.66 13.21 15.66 14.23V18.33H18.33V13.78Z"/>
+              </svg>
             </a>
-            <a href="mailto:mpbaviskar05@gmail.com" class="social-btn" title="Gmail">
+
+            <!-- Email Icon -->
+            <a href="mailto:mpbaviskar05@gmail.com" class="social-btn" title="Gmail" aria-label="Gmail">
               <i data-lucide="mail"></i>
             </a>
           </div>
@@ -352,7 +358,7 @@
 
   <footer>
     <div class="container">
-      <p>&copy; 2026 Mahesh Baviskar. Built with focus and determination.</p>
+      <p>© 2026 Mahesh Baviskar. Built with focus and determination.</p>
     </div>
   </footer>
 
